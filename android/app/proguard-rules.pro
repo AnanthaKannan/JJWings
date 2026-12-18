@@ -8,3 +8,6 @@
 #   http://developer.android.com/guide/developing/tools/proguard.html
 
 # Add any project specific keep options here:
+
+# PDFBox references this optional decoder, which is not used for HTML-to-PDF generation.
+-dontwarn com.gemalto.jp2.JP2Decoder
