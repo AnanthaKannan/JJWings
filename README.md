@@ -16,8 +16,8 @@ https://sites.google.com/
 ## Build
 1. cd android
 2. ./gradlew assembleRelease
-3. The generated APK will be located in `android/app/build/outputs/apk/release
-android\app\build\outputs\bundle\release\app-release.aab
+3. The generated APK will be located in `android/app/build/outputs/apk/release/app-release.apk
+4. The generated abb will be located android\app\build\outputs\bundle\release\app-release.aab
 
 ## Connect device to wifi
 ### verify deice connected
