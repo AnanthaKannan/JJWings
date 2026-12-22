@@ -6,6 +6,17 @@ https://sites.google.com/view/jjwings-abacus-privacy-policy/home
 ## Version
 Node: v24.14.0
 
+### Updating the Android release version
+
+Before each Play Store release:
+
+1. In `android/app/build.gradle`, increase `versionCode` to a number higher than every version code already uploaded to Play Console. Never reuse a code. For example, after code `7`, use `8` (or higher if Play Console already has it).
+2. Update `versionName` in the same file to the user-facing release version, such as changing `"3.0.3"` to `"3.0.4"`.
+3. Keep the project package version in sync by running `npm version 3.0.4 --no-git-tag-version`. Replace `3.0.4` with the new version; this updates `package.json` and `package-lock.json`. This command does not change Android's `versionCode` or `versionName`.
+4. Build the Play Store bundle with `npm run android:release:aab`. Upload `android/app/build/outputs/bundle/release/app-release.aab` to Play Console.
+
+The APK build is available with `npm run android:release:apk` and writes `android/app/build/outputs/apk/release/app-release.apk`.
+
 ## Credential
 Admin: JW001
 Password: Welcome123
@@ -14,10 +25,7 @@ Password: Welcome123
 https://sites.google.com/
 
 ## Build
-1. cd android
-2. ./gradlew assembleRelease
-3. The generated APK will be located in `android/app/build/outputs/apk/release
-android\app\build\outputs\bundle\release\app-release.aab
+Run `npm run android:release:apk` to build an APK, or `npm run android:release:aab` to build the Play Store bundle.
 
 ## Connect device to wifi
 ### verify deice connected
