@@ -413,6 +413,16 @@ export default function StudentDirectoryScreen() {
     handleAssignPress(selectedStudent);
   };
 
+  const handleModalConfigurationPress = () => {
+    if (!selectedStudent) return;
+
+    closeActionsModal();
+    navigation.navigate('StudentConfiguration', {
+      studentId: selectedStudent.id,
+      studentName: selectedStudent.name,
+    });
+  };
+
   const handleModalNotificationsPress = () => {
     if (!selectedStudent) return;
 
@@ -745,6 +755,10 @@ export default function StudentDirectoryScreen() {
             <TouchableBtn
               text="Assign Questions"
               onPress={handleModalAssignPress}
+            />
+            <TouchableBtn
+              text="Configuration"
+              onPress={handleModalConfigurationPress}
             />
             <TouchableBtn
               text="Progress"

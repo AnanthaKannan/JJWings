@@ -27,6 +27,7 @@ import {
   QuestionPaperScreen,
   QuizReviewScreen,
   StudentDirectoryScreen,
+  StudentConfigurationScreen,
   TeacherDirectoryScreen,
   TopExplorerScreen,
   UpdatePasswordScreen,
@@ -39,6 +40,7 @@ const AdminStudentsStack = createNativeStackNavigator({
   screenOptions: { headerShown: false },
   screens: {
     StudentDirectory: { screen: StudentDirectoryScreen },
+    StudentConfiguration: { screen: StudentConfigurationScreen },
     AddStudent: { screen: AddStudentScreen },
     HomeworkLibrary: { screen: HomeworkLibraryScreen },
     CreateNewTask: { screen: CreateNewTaskScreen },
@@ -76,7 +78,10 @@ const AdminTabs = createBottomTabNavigator({
       options: ({ route }) => {
         const routeName =
           getFocusedRouteNameFromRoute(route) ?? 'StudentDirectory';
-        const shouldHideTabBar = routeName === 'AssignHomework';
+        const shouldHideTabBar = [
+          'AssignHomework',
+          'StudentConfiguration',
+        ].includes(routeName);
 
         return {
           tabBarLabel: 'Students',
