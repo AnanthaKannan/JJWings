@@ -79,6 +79,11 @@ const adminNavItems: AdminNavItem[] = [
     routeName: 'AdminProfile',
   },
   {
+    label: 'Configuration',
+    icon: 'settings',
+    routeName: 'AdminConfiguration',
+  },
+  {
     label: 'Billing',
     icon: 'attach-money',
     routeName: 'BillingRevenue',

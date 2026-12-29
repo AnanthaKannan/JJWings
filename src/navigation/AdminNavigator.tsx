@@ -11,6 +11,7 @@ import {
   AchievementsScreen,
   AddStudentScreen,
   AdminMessageScreen,
+  AdminConfigurationScreen,
   AdminNotificationSendScreen,
   AdminProfileScreen,
   AssignByLevelScreen,
@@ -224,6 +225,18 @@ const AdminTabs = createBottomTabNavigator({
         tabBarLabel: 'Profile',
         tabBarIcon: ({ color, size }) => (
           <MaterialIcons name="person" color={color} size={size} />
+        ),
+      },
+    },
+    AdminConfiguration: {
+      screen: AdminConfigurationScreen,
+      options: {
+        tabBarButton: () => null,
+        tabBarItemStyle: { display: 'none' },
+        tabBarStyle: { display: 'none' },
+        tabBarLabel: 'Configuration',
+        tabBarIcon: ({ color, size }) => (
+          <MaterialIcons name="settings" color={color} size={size} />
         ),
       },
     },

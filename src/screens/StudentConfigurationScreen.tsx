@@ -20,7 +20,7 @@ import {
   HomeworkScheduleDay,
   useGetHomeworkScheduleQuery,
   useUpdateHomeworkScheduleMutation,
-} from '../store/studentConfigurationApi';
+} from '../store/configurationApi';
 
 const DAYS: Array<{ key: HomeworkScheduleDay; label: string }> = [
   { key: 'sunday', label: 'Sunday' },

@@ -968,6 +968,7 @@ export const jjWingsApi = createApi({
     'Questions',
     'Homework',
     'HomeworkSchedule',
+    'AdminHomeworkConfiguration',
     'Score',
     'Notifications',
     'Messages',
